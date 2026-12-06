@@ -1,0 +1,170 @@
+=== Challenge 13: Port 135 === 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       448
+  TCP    [::]:135               [::]:0                 LISTENING       448
+=== Challenge 17: Files modified in last 7 days === 
+
+"C:\Windows\Logs\DISM"
+"C:\Windows\Logs\MoSetup"
+"C:\Windows\Logs\NetSetup"
+"C:\Windows\Logs\SetupRecoveryDataTask"
+"C:\Windows\Logs\SystemRestore"
+"C:\Windows\Logs\WinREAgent"
+"C:\Windows\Logs\CBS\CbsPersist_20261122162920.cab"
+"C:\Windows\Logs\CBS\FilterList.log"
+"C:\Windows\Logs\MeasuredBoot\0000000001-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000002-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000002-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000003-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000003-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000004-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000004-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000005-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000005-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000006-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000007-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000007-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000008-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000008-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000009-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000009-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000010-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000010-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000011-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000011-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000012-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000012-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000013-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000013-0000000000.log"
+"C:\Windows\Logs\MoSetup\PFL_Package_for_RollupFix~~amd64~~26100.9974.1.23.xml"
+"C:\Windows\Logs\MoSetup\UpdateAgent.Old.log"
+"C:\Windows\Logs\SetupRecoveryDataTask\diagerr.xml"
+"C:\Windows\Logs\SetupRecoveryDataTask\diagwrn.xml"
+"C:\Windows\Logs\SetupRecoveryDataTask\setupact.log"
+"C:\Windows\Logs\SetupRecoveryDataTask\setuperr.log"
+"C:\Windows\Logs\SIH\SIH.20261110.162032.711.1.etl"
+"C:\Windows\Logs\SIH\SIH.20261110.163756.071.1.etl"
+"C:\Windows\Logs\SIH\SIH.20261115.143731.253.1.etl"
+"C:\Windows\Logs\SIH\SIH.20261122.212917.515.1.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261031_103619_269.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261031_103838_832.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261031_104230_820.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261031_104623_172.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261031_105343_439.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261031_120835_856.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_121004_601.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_121151_837.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_121706_883.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_121827_238.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_122049_143.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_122202_322.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_133814_433.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261103_134329_287.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_112007_943.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_113756_158.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_113940_006.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_114122_873.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_114321_368.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_114943_721.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_115233_552.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261110_115515_722.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_093706_623.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_094336_135.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_094740_128.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_095207_570.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_095336_893.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_140023_921.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_140342_482.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_141346_059.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_141736_825.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_144541_727.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_151540_989.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_151934_505.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_155553_992.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_160705_296.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261115_160839_381.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261122_162852_844.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261122_163329_004.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261122_163500_026.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261122_163731_446.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261122_163930_761.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261122_164357_515.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.10.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.11.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.12.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.13.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.2.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.3.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.4.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.5.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.6.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.7.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.8.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.190917.131.9.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.10.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.2.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.3.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.4.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.5.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.6.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.7.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.8.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.194541.620.9.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261115.210359.763.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.10.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.2.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.3.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.4.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.5.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.6.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.7.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.8.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261122.212916.164.9.etl"
+=== Challenge 18: System Boot Time === 
+System Boot Time:              12/6/2026, 6:33:45 PM
+=== Challenge 19: Robocopy === 
+
+ Log File : C:\dojo\evidence\robocopy.log
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, December 6, 2026 6:50:23 PM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+	    
+Exc Files : *.txt
+	    
+  Options : *.* /TEE /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\
+	                   0	C:\dojo\a\
+	                   0	C:\dojo\a\b\
+	                   0	C:\dojo\a\b\c\
+	                   3	C:\dojo\evidence\
+	    Newer     		       0	robocopy.log
+100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :         4         1         3         0         0         0
+   Bytes :    16.9 k         0    16.9 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, December 6, 2026 6:50:23 PM
+
+=== Challenge 20: System File Check === 
+
+Beginning system scan. This process will take some time.
+
+Beginning verification phase of system scan.
+Verification 100% complete.
+
+Windows Resource Protection did not find any integrity violations.
