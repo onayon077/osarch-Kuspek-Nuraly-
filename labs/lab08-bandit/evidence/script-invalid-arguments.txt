@@ -1,0 +1,9 @@
+$ ./scripts/bandit.sh abc
+Error: Level must be a number.
+Exit code: 1
+$ ./scripts/bandit.sh 13
+Error: Level must be between 0 and 12.
+Exit code: 1
+$ ./scripts/bandit.sh 1 2
+Usage: ./scripts/bandit.sh <level>
+Exit code: 1

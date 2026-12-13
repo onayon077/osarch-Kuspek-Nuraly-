@@ -45,3 +45,4 @@ This repository contains my Operating System Architecture labs, support tickets,
 ## AI use
 
 ChatGPT was used to help organize documentation and explain commands. Lab results and evidence come from the exercises performed in the virtual machines and terminals.
+- [Lab 8 — Bandit and Bash scripting](labs/lab08-bandit/README.md)
