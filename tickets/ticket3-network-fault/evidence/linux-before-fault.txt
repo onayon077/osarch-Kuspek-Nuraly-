@@ -1,0 +1,21 @@
+$ ping -c 4 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=112 time=138 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=112 time=248 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=112 time=250 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=112 time=153 ms
+
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3121ms
+rtt min/avg/max/mdev = 137.945/197.264/249.839/51.923 ms
+
+$ ping -c 4 google.com
+PING google.com (142.251.127.102) 56(84) bytes of data.
+64 bytes from lcfrai-in-f102.1e100.net (142.251.127.102): icmp_seq=1 ttl=105 time=169 ms
+64 bytes from lcfrai-in-f102.1e100.net (142.251.127.102): icmp_seq=2 ttl=105 time=428 ms
+64 bytes from lcfrai-in-f102.1e100.net (142.251.127.102): icmp_seq=3 ttl=105 time=591 ms
+64 bytes from lcfrai-in-f102.1e100.net (142.251.127.102): icmp_seq=4 ttl=105 time=263 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3057ms
+rtt min/avg/max/mdev = 168.569/362.781/590.748/161.126 ms
