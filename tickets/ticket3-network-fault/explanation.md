@@ -1,1 +1,6 @@
-﻿The new computers had lost the correct setting that turns website names into real addresses, so even though the internet line worked, they could not open folders or websites by name. I restored the automatic network settings and removed the broken address on both machines, then restarted them to make sure the fix stays permanent. The shared folder and the internet now open normally — if it happens again, please tell IT which computer it is and what time it started.
+﻿\# Explanation for Madina
+
+
+
+Both new computers had incorrect settings that prevented them from finding websites by name. We corrected those settings and checked that they remained correct after restarting both computers. You should now be able to access websites normally, but please send us the address of the shared folder so we can verify it separately.
+
