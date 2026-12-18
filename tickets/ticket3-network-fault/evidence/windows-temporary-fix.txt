@@ -1,0 +1,20 @@
+﻿nslookup : Non-authoritative answer:
+At line:1 char:1
++ nslookup google.com 2>&1 | Out-File -Encoding utf8 "$env:USERPROFILE\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Non-authoritative answer::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Server:  dns.google
+Address:  8.8.8.8
+
+Name:    google.com
+Addresses:  2a00:1450:400f:802::200e
+	  173.194.221.101
+	  173.194.221.102
+	  173.194.221.138
+	  173.194.221.113
+	  173.194.221.100
+	  173.194.221.139
+

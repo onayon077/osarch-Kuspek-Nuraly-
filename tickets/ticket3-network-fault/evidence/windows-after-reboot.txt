@@ -1,0 +1,85 @@
+
+Configuration for interface "Ethernet"
+    DNS servers configured through DHCP:  192.168.0.1
+    Register with which suffix:           Primary only
+
+Configuration for interface "Loopback Pseudo-Interface 1"
+    Statically Configured DNS Servers:    None
+    Register with which suffix:           Primary only
+
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : lab02-windows
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-E9-B0-17
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::b020:2986:ce30:dd06%7(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.15(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Friday, December 18, 2026 12:06:09 PM
+   Lease Expires . . . . . . . . . . : Friday, December 18, 2026 12:16:09 PM
+   Default Gateway . . . . . . . . . : 10.0.2.1
+   DHCP Server . . . . . . . . . . . : 10.0.2.2
+   DHCPv6 IAID . . . . . . . . . . . : 84410407
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-78-24-B5-08-00-27-E9-B0-17
+   DNS Servers . . . . . . . . . . . : 192.168.0.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Pinging 10.0.2.1 with 32 bytes of data:
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=88ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=109ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=143ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=133ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 88ms, Maximum = 143ms, Average = 118ms
+Non-authoritative answer:
+Server:  UnKnown
+Address:  192.168.0.1
+
+Name:    google.com
+Addresses:  2a00:1450:4010:c09::8a
+	  2a00:1450:4010:c09::8b
+	  2a00:1450:4010:c09::65
+	  2a00:1450:4010:c09::66
+	  173.194.220.113
+	  173.194.220.138
+	  173.194.220.139
+	  173.194.220.100
+	  173.194.220.101
+	  173.194.220.102
+
+
+Pinging google.com [173.194.220.138] with 32 bytes of data:
+Reply from 173.194.220.138: bytes=32 time=96ms TTL=128
+Reply from 173.194.220.138: bytes=32 time=105ms TTL=128
+Reply from 173.194.220.138: bytes=32 time=131ms TTL=128
+Reply from 173.194.220.138: bytes=32 time=100ms TTL=128
+
+Ping statistics for 173.194.220.138:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 96ms, Maximum = 131ms, Average = 108ms
