@@ -1,0 +1,1 @@
+﻿NOTE: This file was originally 0 bytes because 'ping: google.com: Temporary failure in name resolution' was written to stderr and not captured by '| tee'.
